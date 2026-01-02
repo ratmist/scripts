@@ -1,3 +1,6 @@
+# This script will help you track docker processes without using docker commands.
+
+
 #!/bin/bash
 
 HOST_IN_PID=$(stat -Lc '%i' /proc/1/ns/pid)
